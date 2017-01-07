@@ -1,1 +1,0 @@
-Most good websites are planned thoroughly, and this is the easy way to keep it simple. Guidelines are only to avoid JavaScript and Flash (Adobe), which are both proprietary. {The Free Software Foundation has more information.} HTML5 and CSS3 are the major implementations of languages; we do use PEP8 with Python. [<https://www.python.org/dev/peps/>]
