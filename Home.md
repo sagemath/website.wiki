@@ -3,3 +3,5 @@ Check for validity of various elements (such as links, markup, etc.) with [https
 The Gitter is [https://gitter.im/sagemath/website](https://gitter.im/sagemath/website).
 
 As of now, this wiki is the only collaboration/organizational tool that we have for the website.
+
+Documentation (HTML version, in English): <https://github.com/sagemath/documentation/tree/gh-pages/html/en/website>
